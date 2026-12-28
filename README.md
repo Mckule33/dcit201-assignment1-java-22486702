@@ -57,13 +57,13 @@ If balance were public, anyone using the class could directly change it without 
 
 Question 2: Inheritance – Transport Fares
 
-Class Hierarchy
+### Class Hierarchy
 
-Vehicle
-├── Trotro
-├── Taxi
-└── IntercityBus
-    └── VipBus
+- **Vehicle** (Parent Class)
+  - **Trotro**
+  - **Taxi**
+  - **IntercityBus**
+    - **VipBus** (inherits from IntercityBus)
 
 How to Run
 
